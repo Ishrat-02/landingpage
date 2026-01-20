@@ -1,23 +1,26 @@
-import logo from './logo.svg';
+
 import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+      <nav>
+        <img src="images/logo.png" className='logo' alt='logo'/>
+        <ul>
+          <li>
+            <a href='www.google.com'>Travel Guide</a>
+          </li>
+           <li>
+            <a href='www.google.com'>Famous place</a>
+          </li>
+           <li>
+            <a href='www.google.com'>contact us</a>
+          </li>
+          </ul> 
+          <button>
+            <img src='images/icon.png' alt='icon'/>bookings
+            </button> 
+      </nav>
     </div>
   );
 }
